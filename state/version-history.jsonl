@@ -5273,3 +5273,4 @@
 {"ts":"2026-12-09T19:46:48.809Z","baseline_before":"2.1.340","latest_after":"2.1.340","new_versions":[],"subscribers":[],"duration_ms":411}
 {"ts":"2026-12-09T20:03:50.180Z","baseline_before":"2.1.340","latest_after":"2.1.340","new_versions":[],"subscribers":[],"duration_ms":273}
 {"ts":"2026-12-09T20:18:46.339Z","baseline_before":"2.1.340","latest_after":"2.1.340","new_versions":[],"subscribers":[],"duration_ms":367}
+{"ts":"2026-12-09T20:33:07.113Z","baseline_before":"2.1.340","latest_after":"2.1.341","new_versions":["2.1.341"],"subscribers":[{"slug":"tcg-portal","status":"updated","entries_added":90,"pending":12,"acknowledged":78,"duplicates_skipped":0,"versions":["2.1.341"]},{"slug":"compass","status":"updated","entries_added":90,"pending":19,"acknowledged":71,"duplicates_skipped":0,"versions":["2.1.341"]}],"duration_ms":9897}
