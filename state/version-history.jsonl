@@ -6011,3 +6011,4 @@
 {"ts":"2026-12-17T18:46:35.832Z","baseline_before":"2.1.351","latest_after":"2.1.352","new_versions":["2.1.352"],"subscribers":[{"slug":"tcg-portal","status":"updated","entries_added":112,"pending":29,"acknowledged":83,"duplicates_skipped":0,"versions":["2.1.352"]},{"slug":"compass","status":"updated","entries_added":112,"pending":42,"acknowledged":70,"duplicates_skipped":0,"versions":["2.1.352"]}],"duration_ms":8490}
 {"ts":"2026-12-17T19:02:22.213Z","baseline_before":"2.1.352","latest_after":"2.1.352","new_versions":[],"subscribers":[],"duration_ms":485}
 {"ts":"2026-12-17T19:16:33.320Z","baseline_before":"2.1.352","latest_after":"2.1.352","new_versions":[],"subscribers":[],"duration_ms":352}
+{"ts":"2026-12-17T19:31:58.926Z","baseline_before":"2.1.352","latest_after":"2.1.352","new_versions":[],"subscribers":[],"duration_ms":297}
